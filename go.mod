@@ -3,7 +3,7 @@ module github.com/JohanLindvall/proxytron
 go 1.26.0
 
 require (
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/net v0.61.0
 )
 
